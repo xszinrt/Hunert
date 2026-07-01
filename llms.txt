@@ -1,0 +1,25 @@
+# Domain Registry Portfolio
+
+> A curated portfolio of 20 brandable, exact-match, and short domain names across .com, .store, .co, .ai, .xyz, .shop, and .rent, available for direct purchase.
+
+We research, acquire, and sell domain names suited to real businesses across home services, cybersecurity, AI/SaaS, retail, logistics, real estate, and consumer brands. Every listing includes a description, target industry, keywords, and a fixed price — no auctions, no hidden fees.
+
+## Full Inventory
+
+- [Machine-readable inventory (JSON)](https://yourdomain.com/inventory.json): All 20 domains with name, extension, category, price, status, description, and keywords. Updated whenever a domain sells or a new one is listed.
+
+## Featured Domains
+
+- [FurnaceReplacementNearMe.com](https://yourdomain.com/#furnacereplacementnearme-com): HVAC lead generation and home services marketing.
+- [SmartVault.ai](https://yourdomain.com/#smartvault-ai): AI-powered secure storage or password management product.
+- [Helicopter.rent](https://yourdomain.com/#helicopter-rent): Helicopter charter and aerial tour booking.
+- [umaimizu.com](https://yourdomain.com/#umaimizu-com): Japanese-language brand for a water or beverage company.
+
+## Categories
+
+- Home Services, Cybersecurity & Tech, AI & SaaS, Beverage & CPG, Retail & Ecommerce, Real Estate, Logistics, Automotive Retail, Hosting & Dev Tools, Brandable Short Names.
+
+## How to Buy
+
+- Contact for purchase, negotiation, or escrow: [yourdomain.com/contact](https://yourdomain.com/contact)
+- All prices in USD. Domains transfer via standard registrar push or escrow service upon payment.
